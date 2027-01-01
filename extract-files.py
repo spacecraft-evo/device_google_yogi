@@ -8,7 +8,7 @@ set -e
 
 MY_DIR="$(cd "$(dirname "${0}")"; pwd -P)"
 
-# The real script runs from device/google/spacecraft/kodiak (its shebang sets a
+# The real script runs from device/google/spacecraft/yogi (its shebang sets a
 # relative PYTHONPATH), so make path arguments absolute first: a relative
 # factory zip or dump path must stay relative to the caller's directory.
 ARGS=()

@@ -2,5 +2,9 @@
   {
     "repository": "device_google_spacecraft",
     "target_path": "device/google/spacecraft"
+  },
+  {
+    "repository": "vendor_google_yogi",
+    "target_path": "vendor/google/yogi"
   }
 ]
